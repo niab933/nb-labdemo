@@ -1,0 +1,414 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #171416;
+    color: #E9E0DA;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+    background-color: #21171B;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #3B2830;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    letter-spacing: 4px;
+    color: #E9E0DA;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #D8BFC0;
+    transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+}
+
+/* HOME PAGE */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(23,20,22,0.48),
+            rgba(23,20,22,0.85)
+        ),
+        url("images/background.jpg") center/cover no-repeat;
+
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.small-heading,
+.section-label {
+    color: #C18B96;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 10vw, 115px);
+    font-weight: 400;
+    line-height: 0.9;
+    margin-bottom: 25px;
+}
+
+.hero h1 em,
+.album-information h2 em {
+    color: #C18B96;
+}
+
+.hero-description {
+    color: #E9E0DA;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.button {
+    display: inline-block;
+    border: 1px solid #C18B96;
+    padding: 13px 28px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #681E2D;
+    border-color: #681E2D;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    max-width: 750px;
+    margin: auto;
+    padding: 110px 30px;
+    text-align: center;
+}
+
+.introduction h2,
+.track-section h2,
+.social-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.introduction p:not(.section-label) {
+    color: #C7B9B8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    color: #C18B96;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* ALBUM PAGE */
+
+.album-page,
+.about-page {
+    padding: 70px 8%;
+}
+
+.album-heading,
+.about-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.album-heading h1,
+.about-heading h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 65px;
+    font-weight: 400;
+}
+
+.album-heading > p:last-child,
+.about-heading > p:last-child {
+    color: #C7B9B8;
+    font-size: 14px;
+}
+
+.album-details {
+    max-width: 950px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.album-art {
+    flex: 1;
+}
+
+.album-art img {
+    width: 100%;
+    display: block;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.album-information {
+    flex: 1;
+}
+
+.album-information h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 65px;
+    font-weight: 400;
+    line-height: 0.95;
+    margin-bottom: 15px;
+}
+
+.artist-name {
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.album-information > p:not(.section-label):not(.artist-name):not(.genre) {
+    color: #C7B9B8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.genre {
+    color: #C18B96;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* TRACKLIST */
+
+.track-section {
+    max-width: 750px;
+    margin: 100px auto 40px;
+}
+
+.track-section h2 {
+    margin-bottom: 30px;
+}
+
+.track {
+    display: grid;
+    grid-template-columns: 40px 1fr 25px;
+    align-items: center;
+    padding: 17px 5px;
+    border-bottom: 1px solid #49323B;
+}
+
+.track span {
+    color: #C18B96;
+    font-size: 11px;
+}
+
+.track p {
+    font-size: 14px;
+}
+
+.track:hover {
+    color: #C18B96;
+}
+
+/* ABOUT PAGE */
+
+.artist-section {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.artist-image {
+    flex: 1;
+}
+
+.artist-image img {
+    width: 100%;
+    display: block;
+}
+
+.artist-information {
+    flex: 1;
+}
+
+.artist-information h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.artist-information p:not(.section-label) {
+    font-size: 14px;
+    color: #C7B9B8;
+    margin-bottom: 20px;
+}
+
+/* ARTIST QUOTE */
+
+.artist-quote {
+    text-align: center;
+    margin: 110px 0;
+    padding: 60px 20px;
+    background-color: #3B101C;
+}
+
+.artist-quote h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.artist-quote p {
+    color: #D8BFC0;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 20px;
+}
+
+/* SOCIAL LINKS */
+
+.social-section {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: #C18B96;
+    font-size: 13px;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #21171B;
+    border-top: 1px solid #3B2830;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #A98E91;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .album-details,
+    .artist-section {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .album-information h2 {
+        font-size: 55px;
+    }
+
+    .album-heading h1,
+    .about-heading h1 {
+        font-size: 50px;
+    }
+
+    .introduction h2 {
+        font-size: 38px;
+    }
+
+    .album-page,
+    .about-page {
+        padding: 50px 7%;
+    }
+
+    .social-links {
+        gap: 18px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+}
